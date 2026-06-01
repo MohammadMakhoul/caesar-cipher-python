@@ -162,4 +162,4 @@ Information Technology Student
 Passionate about Software Development, Cybersecurity, and AI-powered solutions.
 
 GitHub: https://github.com/MohammadMakhoul
-LinkedIn: https://www.linkedin.com/in/mohammad-makhoul
+LinkedIn: [https://www.linkedin.com/in/mohammad-makhoul](https://www.linkedin.com/posts/mohammad-makhoul_cybersecurity-encryption-programming-activity-7466167536842248192-26vU?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEn5EvkBzB3PyR6-4m77k0MsXqcktRsmER8)
