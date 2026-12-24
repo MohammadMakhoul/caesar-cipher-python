@@ -121,19 +121,19 @@ This project was built to practice:
 Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/text-encryption-system.git
+git clone https://github.com/MohammadMakhoul/caesar-cipher-python.git
 ```
 
 Navigate to the project directory:
 
 ```bash
-cd text-encryption-system
+cd caesar-cipher-python
 ```
 
 Run the application:
 
 ```bash
-python main.py
+python Encryption.py
 ```
 
 ---
